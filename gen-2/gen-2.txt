@@ -1,4 +1,4 @@
-Day 1:
--write here-
-Day 2:
--write here-
+Sprout growth started 10 days after planted
+Bud growth started 48 days after planted
+Fruit growth started 75 days after planted
+Fruit finished growing 125 days after planted
